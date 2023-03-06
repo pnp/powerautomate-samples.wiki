@@ -1,4 +1,4 @@
-For more info about how to use the Power Apps Samples, please look for the `Prerequisites` & the `Minimal Path to Awesome` sections in the `readme.md` file in every sample directory.
+For more info about how to use the Power Automate Samples, please look for the `Prerequisites` & the `Minimal Path to Awesome` sections in the `readme.md` file in every sample directory.
 
 Examples:
 
